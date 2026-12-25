@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YOUR NAME</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <p id="menu">
+    <b>Home</b> |
+    <a href="about.html">About me</a> |
+    <a href="photos.html">Photos</a> |
+    <a href="writing.html">Writing</a> |
+    <a href="links.html">Links</a>
+  </p>
+  <hr>
+
+<!-- ===== EDIT BELOW THIS LINE ===== -->
+
+<h1>YOUR NAME</h1>
+
+<p>Welcome to my home page.</p>
+
+<h2>What's new</h2>
+<ul>
+  <li>25 December 2026: the site is online</li>
+</ul>
+
+<p id="visits"></p>
+<script>
+  // Counts this visitor's own visits. The number stays in their browser.
+  try {
+    var n = Number(localStorage.getItem('visits') || 0) + 1;
+    localStorage.setItem('visits', n);
+    document.getElementById('visits').textContent = 'Your visits to this website: ' + n;
+  } catch (e) {}
+</script>
+
+<!-- ===== EDIT ABOVE THIS LINE ===== -->
+
+  <hr>
+  <p><a href="mailto:you@example.com">E-mail me</a></p>
+  <p>Last updated: <script>document.write(new Date(document.lastModified).toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'}))</script></p>
+
+</body>
+</html>

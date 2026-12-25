@@ -1,0 +1,18 @@
+body {
+  max-width: 600px;
+  margin: 24px;
+  background: #fff;
+  color: #000;
+  font: 18px/1.5 "Times New Roman", Times, serif;
+}
+a, a:visited { color: #000; }
+a:hover, a:focus-visible { background: #000; color: #fff; }
+h1 { font-size: 32px; line-height: 1.2; }
+h2 { font-size: 20px; margin: 28px 0 4px; }
+hr { border: 0; border-top: 1px solid #000; margin: 16px 0; }
+img {
+  max-width: 100%;
+  border: 1px solid #000;
+  box-sizing: border-box;
+  filter: grayscale(1); /* delete this line to show photos in colour */
+}
